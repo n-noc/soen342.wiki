@@ -1,4 +1,5 @@
-use case diagram: [use case diagram.pdf](https://github.com/user-attachments/files/22788490/use.case.diagram.pdf)
+use case diagram: [342 use cases.pdf](https://github.com/user-attachments/files/22803578/342.use.cases.pdf)
+
 
 domain model: [domain model.pdf](https://github.com/user-attachments/files/22754798/domain.model.pdf)
 
