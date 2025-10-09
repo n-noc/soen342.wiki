@@ -3,3 +3,6 @@ use case diagram: [(https://github.com/user-attachments/files/22803578/342.use.c
 
 domain model: [domain model.pdf](https://github.com/user-attachments/files/22754798/domain.model.pdf)
 
+package diagram: [package diagram.pdf](https://github.com/user-attachments/files/22803746/package.diagram.pdf)
+
+
