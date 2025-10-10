@@ -6,3 +6,5 @@ Domain model: [domain model.pdf](https://github.com/user-attachments/files/22754
 Package diagram: [package diagram.pdf](https://github.com/user-attachments/files/22803746/package.diagram.pdf)
 
 Sequence diagram: [Startup.pdf](https://github.com/user-attachments/files/22821833/Startup.pdf)
+
+
