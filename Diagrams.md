@@ -5,7 +5,9 @@ Domain model: [domain model.pdf](https://github.com/user-attachments/files/22754
 
 Package diagram: [package diagram.pdf](https://github.com/user-attachments/files/22803746/package.diagram.pdf)
 
-Sequence diagram: [Startup.pdf](https://github.com/user-attachments/files/22821833/Startup.pdf)
+Sequence diagram: 
+1. [Startup.pdf](https://github.com/user-attachments/files/22821833/Startup.pdf)
+2. [Search.pdf](https://github.com/user-attachments/files/22825736/Search.pdf)
 
 UML Class Diagram: [uml class diagram 342.pdf](https://github.com/user-attachments/files/22822826/uml.class.diagram.342.pdf)
 
