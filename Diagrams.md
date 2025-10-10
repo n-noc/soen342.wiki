@@ -7,7 +7,10 @@ Package diagram: [package diagram.pdf](https://github.com/user-attachments/files
 
 Sequence diagram: 
 1. [Startup.pdf](https://github.com/user-attachments/files/22821833/Startup.pdf)
-2. [Search.pdf](https://github.com/user-attachments/files/22825736/Search.pdf)
+2. [Search.pdf](https://github.com/user-attachments/files/22825736/Search.pdf) (Search Direct+Indirect)
+3. [View All Routes.pdf](https://github.com/user-attachments/files/22858718/View.All.Routes.pdf)
+4. [Sort.pdf](https://github.com/user-attachments/files/22858863/Sort.pdf)
+
 
 UML Class Diagram: [uml class diagram 342.pdf](https://github.com/user-attachments/files/22822826/uml.class.diagram.342.pdf)
 
