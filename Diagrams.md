@@ -10,11 +10,12 @@ Sequence diagram:
 
 1. [Startup.pdf](https://github.com/user-attachments/files/22821833/Startup.pdf)
 2. [Register.pdf](https://github.com/user-attachments/files/23430090/Register.pdf)
-2. [Search.pdf](https://github.com/user-attachments/files/23429994/Search.pdf) (Search Direct+Indirect)
+3. [Search.pdf](https://github.com/user-attachments/files/23429994/Search.pdf) (Search Direct+Indirect)
+4. [Confirm&Ticket.pdf](https://github.com/user-attachments/files/23434759/Confirm.Ticket.pdf)
 
 
-3. [View All Routes.pdf](https://github.com/user-attachments/files/22858718/View.All.Routes.pdf)
-4. [Sort.pdf](https://github.com/user-attachments/files/22858863/Sort.pdf)
+[View All Routes.pdf](https://github.com/user-attachments/files/22858718/View.All.Routes.pdf)
+[Sort.pdf](https://github.com/user-attachments/files/22858863/Sort.pdf)
 
 
 UML Class Diagram: [uml class diagram 342.pdf](https://github.com/user-attachments/files/22822826/uml.class.diagram.342.pdf)
