@@ -6,8 +6,10 @@ Domain model: [domain model.pdf](https://github.com/user-attachments/files/22754
 Package diagram: [package diagram.pdf](https://github.com/user-attachments/files/22803746/package.diagram.pdf)
 
 Sequence diagram: 
-1. [Startup.pdf](https://github.com/user-attachments/files/22821833/Startup.pdf)
 
+
+1. [Startup.pdf](https://github.com/user-attachments/files/22821833/Startup.pdf)
+2. [Register.pdf](https://github.com/user-attachments/files/23430090/Register.pdf)
 2. [Search.pdf](https://github.com/user-attachments/files/23429994/Search.pdf) (Search Direct+Indirect)
 
 
