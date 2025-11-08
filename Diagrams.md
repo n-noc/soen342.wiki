@@ -12,6 +12,7 @@ Sequence diagram:
 2. [Register.pdf](https://github.com/user-attachments/files/23430090/Register.pdf)
 3. [Search.pdf](https://github.com/user-attachments/files/23429994/Search.pdf) (Search Direct+Indirect)
 4. [Confirm&Ticket.pdf](https://github.com/user-attachments/files/23434759/Confirm.Ticket.pdf)
+5. [Summary.pdf](https://github.com/user-attachments/files/23434895/Summary.pdf)
 
 
 [View All Routes.pdf](https://github.com/user-attachments/files/22858718/View.All.Routes.pdf)
