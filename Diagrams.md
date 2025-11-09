@@ -25,7 +25,8 @@ older sequence diagrams
 2. [Sort.pdf](https://github.com/user-attachments/files/22858863/Sort.pdf)
 
 
-UML Class Diagram: [uml class diagram 342.pdf](https://github.com/user-attachments/files/22822826/uml.class.diagram.342.pdf)
+UML Class Diagram: [342 class diagram.pdf](https://github.com/user-attachments/files/23441894/342.class.diagram.pdf)
 
-System Operations: [system operations 342.pdf](https://github.com/user-attachments/files/22822827/system.operations.342.pdf)
+System Operations: [342 operations contract.pdf](https://github.com/user-attachments/files/23441893/342.operations.contract.pdf)
+
 
