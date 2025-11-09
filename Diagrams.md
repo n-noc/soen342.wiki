@@ -4,7 +4,8 @@ Use case diagram: [342 use case diagram.pdf](https://github.com/user-attachments
 
 
 
-Domain model: [domain model.pdf](https://github.com/user-attachments/files/22754798/domain.model.pdf)
+Domain model: [342 domain model.pdf](https://github.com/user-attachments/files/23436055/342.domain.model.pdf)
+
 
 Package diagram: [package diagram.pdf](https://github.com/user-attachments/files/22803746/package.diagram.pdf)
 
