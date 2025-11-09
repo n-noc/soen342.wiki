@@ -7,7 +7,8 @@ Use case diagram: [342 use case diagram.pdf](https://github.com/user-attachments
 Domain model: [342 domain model.pdf](https://github.com/user-attachments/files/23436055/342.domain.model.pdf)
 
 
-Package diagram: [package diagram.pdf](https://github.com/user-attachments/files/22803746/package.diagram.pdf)
+Package diagram: [342 package diagram.pdf](https://github.com/user-attachments/files/23436124/342.package.diagram.pdf)
+
 
 Sequence diagram: 
 
