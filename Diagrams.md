@@ -1,4 +1,7 @@
-Use case diagram: [(https://github.com/user-attachments/files/22803578/342.use.cases.pdf)](https://liveconcordia-my.sharepoint.com/:w:/g/personal/n_nocera_live_concordia_ca/EXBQ40X_CjFBunYKhQpzczAB56FTUUDXPjcw9blCqJa8Og?e=TRHqFv)
+Use case descriptions: [(https://github.com/user-attachments/files/22803578/342.use.cases.pdf)](https://liveconcordia-my.sharepoint.com/:w:/g/personal/n_nocera_live_concordia_ca/EXBQ40X_CjFBunYKhQpzczAB56FTUUDXPjcw9blCqJa8Og?e=TRHqFv)
+
+Use case diagram: [342 use case diagram.pdf](https://github.com/user-attachments/files/23435886/342.use.case.diagram.pdf)
+
 
 
 Domain model: [domain model.pdf](https://github.com/user-attachments/files/22754798/domain.model.pdf)
