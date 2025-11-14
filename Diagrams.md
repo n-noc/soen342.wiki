@@ -3,8 +3,7 @@ Use case descriptions: [(https://github.com/user-attachments/files/22803578/342.
 Use case diagram: [342 use case diagram.pdf](https://github.com/user-attachments/files/23441600/342.use.case.diagram.pdf)
 
 
-
-Domain model: [342 domain model.pdf](https://github.com/user-attachments/files/23436055/342.domain.model.pdf)
+Domain model: [342 domain model.pdf](https://github.com/user-attachments/files/23539223/342.domain.model.pdf)
 
 
 Package diagram: [342 package diagram.pdf](https://github.com/user-attachments/files/23436124/342.package.diagram.pdf)
