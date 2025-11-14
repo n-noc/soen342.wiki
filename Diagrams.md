@@ -29,4 +29,7 @@ UML Class Diagram: [342 class diagram.pdf](https://github.com/user-attachments/f
 
 System Operations: [342 operations contract.pdf](https://github.com/user-attachments/files/23441893/342.operations.contract.pdf)
 
+State Diagram: [342 state diagram.pdf](https://github.com/user-attachments/files/23539068/342.state.diagram.pdf)
+
+
 
