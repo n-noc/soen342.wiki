@@ -15,7 +15,8 @@ Note: website doesn't allow underlined words but we included ":" for instances
 1. [Startup.pdf](https://github.com/user-attachments/files/22821833/Startup.pdf)
 2. [Register.pdf](https://github.com/user-attachments/files/23691110/Register.pdf) 
 3. [Search.pdf](https://github.com/user-attachments/files/23429994/Search.pdf) (Search Direct+Indirect)
-4. [Confirm&Ticket.pdf](https://github.com/user-attachments/files/23434759/Confirm.Ticket.pdf)
+4. [Confirmres&issueTicket.pdf](https://github.com/user-attachments/files/23691357/Confirmres.issueTicket.pdf)
+
 5. [Summary.pdf](https://github.com/user-attachments/files/23434895/Summary.pdf)
 6. [ViewTrips.pdf](https://github.com/user-attachments/files/23434993/ViewTrips.pdf)
 
