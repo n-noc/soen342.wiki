@@ -18,7 +18,8 @@ Note: website doesn't allow underlined words but we included ":" for instances
 4. [Confirmres&issueTicket.pdf](https://github.com/user-attachments/files/23691357/Confirmres.issueTicket.pdf)
 
 5. [Summary.pdf](https://github.com/user-attachments/files/23434895/Summary.pdf)
-6. [ViewTrips.pdf](https://github.com/user-attachments/files/23434993/ViewTrips.pdf)
+6. [ViewAllTrips.pdf](https://github.com/user-attachments/files/23691408/ViewAllTrips.pdf)
+
 
 older sequence diagrams
 1. [View All Routes.pdf](https://github.com/user-attachments/files/22858718/View.All.Routes.pdf)
