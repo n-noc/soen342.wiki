@@ -12,8 +12,8 @@ Package diagram: [342 package diagram.pdf](https://github.com/user-attachments/f
 Sequence diagram: 
 Note: website doesn't allow underlined words but we included ":" for instances
 
-1. [Startup.pdf](https://github.com/user-attachments/files/22821833/Startup.pdf) 
-2. [Register.pdf](https://github.com/user-attachments/files/23430090/Register.pdf)
+1. [Startup.pdf](https://github.com/user-attachments/files/22821833/Startup.pdf)
+2. [Register.pdf](https://github.com/user-attachments/files/23691110/Register.pdf) 
 3. [Search.pdf](https://github.com/user-attachments/files/23429994/Search.pdf) (Search Direct+Indirect)
 4. [Confirm&Ticket.pdf](https://github.com/user-attachments/files/23434759/Confirm.Ticket.pdf)
 5. [Summary.pdf](https://github.com/user-attachments/files/23434895/Summary.pdf)
