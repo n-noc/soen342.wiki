@@ -37,3 +37,7 @@ Communication Diagrams:
 [SearchCommunicationDiagram.pdf](https://github.com/user-attachments/files/23565361/SearchCommunicationDiagram.pdf)
 
 [ConfirmRes.pdf](https://github.com/user-attachments/files/23565362/ConfirmRes.pdf)
+
+OCL:
+
+[OCLexpressions.pdf](https://github.com/user-attachments/files/23701731/OCLexpressions.pdf)
